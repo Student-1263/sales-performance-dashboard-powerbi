@@ -9,7 +9,7 @@ The dashboard provides insights into sales performance through KPIs, category an
 
 Dashboard Preview
 
-(dashboard.png)
+![Dashboard](dashboard.png)
 
 
 Dashboard Features
